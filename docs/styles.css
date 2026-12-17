@@ -61,3 +61,21 @@ footer { min-height:115px; background:#041722; color:#81959c; display:flex; alig
 footer>a:last-child{color:#b4c3c7}
 @media(max-width:900px){nav{display:none}.location{display:none}.hero{min-height:500px}.hero-status{display:none}.conditions{margin:-20px 20px 0;grid-template-columns:1fr 1fr}.conditions article{border-right:0;border-bottom:1px solid var(--line)}.conditions article:nth-child(odd){border-right:1px solid var(--line)}.conditions article:last-child{border-right:0;border-bottom:0}.forecast-section{padding:70px 20px}.model-figures{padding:0 20px 70px}.figure-grid{grid-template-columns:1fr}.model{grid-template-columns:1fr;gap:55px}.section-heading{align-items:start}.update{display:none}}
 @media(max-width:560px){.topbar{height:62px}.hero{padding:60px 24px 55px;min-height:440px}.place{font-size:12px}h1{font-size:54px}.lede{font-size:14px}.conditions{grid-template-columns:1fr;margin:-14px 14px 0}.conditions article{min-height:102px;border-right:0;border-bottom:1px solid var(--line)!important}.rating-card{min-height:112px!important}.forecast-section{padding:60px 14px 70px}.chart-toolbar>div{display:none}.model{padding:75px 24px}.model h2{font-size:42px}footer{padding:30px 24px;gap:20px;align-items:flex-start;flex-direction:column}footer p{margin:0}}
+
+/* XBeach recorded experiments */
+.xbeach-intro,.xbeach-films{max-width:1200px;margin:0 auto;padding:64px 24px 32px}
+.xbeach-intro h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.04em;margin:12px 0 20px;line-height:1.1}
+.xbeach-intro>p{max-width:760px;line-height:1.7;color:var(--muted)}
+.xbeach-speed{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:700;color:var(--ocean)!important}
+.xbeach-speed span{font-weight:400;color:var(--muted)}
+.xbeach-films{padding-top:0;padding-bottom:72px;display:grid;gap:32px}
+.xbeach-film{background:white;border:1px solid var(--line);overflow:hidden;box-shadow:0 12px 40px rgba(15,43,50,.05)}
+.xbeach-film-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px}
+.xbeach-film h2{font-size:clamp(22px,4vw,32px);margin:7px 0 0;letter-spacing:-.025em}
+.xbeach-badge{white-space:nowrap;background:var(--foam);color:var(--ocean);font-size:11px;font-weight:700;letter-spacing:.08em;padding:8px 10px}
+.xbeach-film video{display:block;width:100%;height:auto;aspect-ratio:1164/780;background:#061e2d}
+.xbeach-film-caption{display:flex;justify-content:space-between;gap:24px;padding:18px 24px;font-size:12px;line-height:1.6;color:var(--muted)}
+.xbeach-film-caption p{margin:0;max-width:750px}.xbeach-film-caption a{color:var(--ocean);white-space:nowrap}
+.xbeach-note{font-size:12px;line-height:1.7;color:var(--muted)}.xbeach-note a{text-decoration:underline}
+@media(max-width:900px){.topbar nav{display:flex;gap:20px}}
+@media(max-width:560px){.topbar{height:auto;min-height:62px;flex-wrap:wrap;padding-top:16px}.topbar nav{order:3;flex-basis:100%;height:44px;justify-content:space-between;gap:12px;font-size:12px}.xbeach-intro{padding:40px 16px 24px}.xbeach-films{padding:0 16px 48px;gap:24px}.xbeach-film-heading{padding:18px 14px}.xbeach-film-caption{padding:16px;flex-direction:column;gap:10px}}
